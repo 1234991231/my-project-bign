@@ -1,0 +1,28 @@
+﻿  BignumApplication_x64.cpp
+  bignum.cpp
+  paramalg.cpp
+  random_c.cpp
+  strutils.cpp
+  Создание кода...
+  bn_add.c
+  bn_asm.c
+  bn_ctx.c
+  bn_div.c
+  bn_exp.c
+  bn_exp2.c
+  bn_gcd.c
+  bn_kron.c
+  bn_lib.c
+  bn_mod.c
+  bn_mont.c
+  bn_mul.c
+  bn_print.c
+  bn_rand.c
+D:\MCU_STM32\BignumApplication_x64\crypt\bn_rand.c(124,12): warning C4101: tim: неиспользованная локальная переменная
+  bn_recp.c
+  bn_shift.c
+  bn_sqr.c
+  bn_sqrt.c
+  bn_word.c
+  Создание кода...
+  BignumApplication_x64.vcxproj -> D:\MCU_STM32\BignumApplication_x64\x64\Debug\BignumApplication_x64.exe
